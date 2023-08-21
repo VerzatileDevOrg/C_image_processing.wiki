@@ -33,13 +33,13 @@ https://www.collabora.com/news-and-blog/blog/2021/03/18/build-and-run-gtk-4-appl
 
 How to setup GTK 4 Library within the project:
 
-Step 1: in  Msys2 terminal you write this  pacman -S mingw-w64-x86_64-gtk4 \
+Step 1: in  Msys2 terminal you write this  ``` pacman -S mingw-w64-x86_64-gtk4 \ ```
 
-Step 2: pacman -S mingw-w64-x86_64-toolchain base-devel
+Step 2: ``` pacman -S mingw-w64-x86_64-toolchain base-devel ```
 
 Step 3: have or make a c Project codebase.
 
-Step 4: In main.c you want to try the code so copy paste: ->
+Step 4: In ``` main.c ``` you want to try the code so copy paste: ->
 
 ```c
 #include <gtk/gtk.h>
