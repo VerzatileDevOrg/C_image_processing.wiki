@@ -44,16 +44,12 @@ Step 4: In ``` main.c ``` you want to try the code so copy paste: ->
 ```c
 #include <gtk/gtk.h>
 
-static void
-print_hello (GtkWidget *widget,
-             gpointer   data)
+static void print_hello(GtkWidget *widget, gpointer data)
 {
   g_print ("Hello World\n");
 }
 
-static void
-activate (GtkApplication *app,
-          gpointer        user_data)
+static void activate(GtkApplication *app, gpointer user_data)
 {
   GtkWidget *window;
   GtkWidget *button;
@@ -69,9 +65,7 @@ activate (GtkApplication *app,
   gtk_window_present (GTK_WINDOW (window));
 }
 
-int
-main (int    argc,
-      char **argv)
+int main (int argc, char **argv)
 {
   GtkApplication *app;
   int status;
