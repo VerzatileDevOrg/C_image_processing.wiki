@@ -1,32 +1,3 @@
-Resources Used:
-
----
-
-Setup GTK 4 Cmake / without Cmake
-
-https://www.youtube.com/watch?v=TyFXwHklg6A
-
-GTK commands to download libraries through msys2
-
-https://www.gtk.org/docs/installations/windows/
-
-Another way to Download GTK 4 for windows (Don't use this one, but might work as well)
-
-https://www.youtube.com/watch?v=78j-Gvx2MP0
-
-Code and instructions for mingw Installation
-
-https://code.visualstudio.com/docs/cpp/config-mingw
-
-Edit Environment variables (This is so you can setup the Bin folder for mingw etc)
-
-https://docs.oracle.com/en/database/oracle/machine-learning/oml4r/1.5.1/oread/creating-and-modifying-environment-variables-on-windows.html#GUID-DD6F9982-60D5-48F6-8270-A27EC53807D0
-
-Some GTK instructions and usage
-
-https://www.collabora.com/news-and-blog/blog/2021/03/18/build-and-run-gtk-4-applications-with-visual-studio/
-
-
 ---
 
 How to setup GTK 4 Library within the project:
@@ -253,3 +224,32 @@ C/C++ Extension pack.
 C/C++ Runner
 
 Amiga C/C++ Compiler
+
+Resources Used:
+
+---
+
+Setup GTK 4 Cmake / without Cmake
+
+https://www.youtube.com/watch?v=TyFXwHklg6A
+
+GTK commands to download libraries through msys2
+
+https://www.gtk.org/docs/installations/windows/
+
+Another way to Download GTK 4 for windows (Don't use this one, but might work as well)
+
+https://www.youtube.com/watch?v=78j-Gvx2MP0
+
+Code and instructions for mingw Installation
+
+https://code.visualstudio.com/docs/cpp/config-mingw
+
+Edit Environment variables (This is so you can setup the Bin folder for mingw etc)
+
+https://docs.oracle.com/en/database/oracle/machine-learning/oml4r/1.5.1/oread/creating-and-modifying-environment-variables-on-windows.html#GUID-DD6F9982-60D5-48F6-8270-A27EC53807D0
+
+Some GTK instructions and usage
+
+https://www.collabora.com/news-and-blog/blog/2021/03/18/build-and-run-gtk-4-applications-with-visual-studio/
+
