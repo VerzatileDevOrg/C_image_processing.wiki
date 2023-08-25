@@ -2,7 +2,7 @@
 
 How to setup GTK 4 Library within the project:
 
-Step 1: in  Msys2 terminal you write this  ``` pacman -S mingw-w64-x86_64-gtk4 \ ```
+Step 1: in  Msys2 terminal you write this  ``` pacman -S mingw-w64-x86_64-gtk4```
 
 Step 2: ``` pacman -S mingw-w64-x86_64-toolchain base-devel ```
 
