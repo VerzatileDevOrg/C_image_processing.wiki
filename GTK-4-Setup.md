@@ -82,7 +82,7 @@ Step 6: you need this exact promt, make sure that the root directory is correct!
 
 Step 7: Make sure you add it into "edit environment settings"    You got to add it to the System Environment - >
 
-```C:/msys64/mingw64/bin   ```     <- Add which ever directory it is in, though if you change it remember to do it in Tasks & c_cpp_properties.json
+```C:\msys64\mingw64\bin   ```     <- Add which ever directory it is in, though if you change it remember to do it in Tasks & c_cpp_properties.json
 
 You need to add the bin folder that you downloaded mingw64 to and the gtk4 will be there as well
 
