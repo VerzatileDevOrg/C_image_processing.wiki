@@ -4,7 +4,8 @@
 4. Use ``` pacman -S mingw-w64-x86_64-libjpeg ``` in Msys2
 5. Use ``` pacman -Syu ``` In Msys2 (Makes sure all packages are applied.
 6. The following is with GTK 4 and JpegLib -> c_cpp_properties.json
-``` {
+```c 
+{
     "configurations": [
         {
             "name": "Win32",
@@ -33,7 +34,7 @@
 ```
 
 7. The following for Tasks.json:
-```
+```c
 {
 	"version": "2.0.0",
 	"tasks": [
