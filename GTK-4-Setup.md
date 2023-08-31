@@ -2,13 +2,21 @@
 
 How to setup GTK 4 Library within the project:
 
-Step 1: in  Msys2 terminal you write this  ``` pacman -S mingw-w64-x86_64-gtk4```
+Step 1: in  Msys2 terminal, write:  
 
-Step 2: ``` pacman -S mingw-w64-x86_64-toolchain base-devel ```
+``` pacman -S mingw-w64-x86_64-gtk4```
 
-Step 3: have or make a c Project codebase.
+Step 2: 
 
-Step 4: In ``` main.c ``` you want to try the code so copy paste: ->
+``` pacman -S mingw-w64-x86_64-toolchain base-devel ```
+
+Step 3: 
+
+C Project codebase (New Project/ Existing.
+
+Step 4: 
+
+In ``` main.c ``` paste the following (Right-click, Paste) ->
 
 ```c
 #include <gtk/gtk.h>
@@ -48,9 +56,11 @@ int main (int argc, char **argv)
 }
 ```
 
-Step 5: Open c_cpp_proprties.json if you don't have one make it!
+Step 5: 
 
-Step 6: you need this exact promt, make sure that the root directory is correct!!!!    And add the following -> 
+Open c_cpp_proprties.json if you don't have one make it!
+
+Step 6: Add the exact promt, make sure that the root directory is as you installed MSYS2 (Otherwise change directory pathing). Add -> 
 
 ```c
 {
@@ -80,11 +90,13 @@ Step 6: you need this exact promt, make sure that the root directory is correct!
 }
 ```
 
-Step 7: Make sure you add it into "edit environment settings"    You got to add it to the System Environment - >
+Step 7: Add the following to windows "Edit environment settings” Under System Environment add ->
 
-```C:\msys64\mingw64\bin   ```     <- Add which ever directory it is in, though if you change it remember to do it in Tasks & c_cpp_properties.json
+```C:\msys64\mingw64\bin   ```     
 
-You need to add the bin folder that you downloaded mingw64 to and the gtk4 will be there as well
+<- Add the path to the directory it was installed to by default it is (As written), though if you change it remember to Change it in Tasks & c_cpp_properties.json where required.
+
+Add the bin folder that you downloaded ‘mingw64’ to and the gtk4 will be there as well
 
 Make sure that the bin path to the mingw64 is right after Program Files or it might not work!
 
@@ -214,16 +226,6 @@ Step 8: Add task.json
  ]
 } 
 ```
-
-You also require the following extensions:
-
-C/C++ 
-
-C/C++ Extension pack.
-
-C/C++ Runner
-
-Amiga C/C++ Compiler
 
 Resources Used:
 
