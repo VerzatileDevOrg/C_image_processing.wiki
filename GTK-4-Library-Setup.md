@@ -92,7 +92,9 @@ Step 6: Add the exact promt, make sure that the root directory is as you install
 
 Step 7: Add the following to windows "Edit environment settings” Under System Environment add ->
 
-```C:\msys64\mingw64\bin   ```     
+-> PATH -> Edit -> new
+
+``` C:\msys64\mingw64\bin   ```     
 
 <- Add the path to the directory it was installed to by default it is (As written), though if you change it remember to Change it in Tasks & c_cpp_properties.json where required.
 
