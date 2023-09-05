@@ -102,7 +102,7 @@ Add the bin folder that you downloaded ‘mingw64’ to and the gtk4 will be the
 
 Make sure that the bin path to the mingw64 is right after Program Files or it might not work!
 
-Step 8: Add task.json
+Step 8: Add tasks.json
 
 ```c
 {
